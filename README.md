@@ -1,102 +1,90 @@
-# Hi there, I'm Sujal Gupta! 👋
 
-![greetings](https://media.giphy.com/media/3ornk57KwDXf81rjWM/giphy.gif?cid=790b7611ssa0zanw2eoxjzuq52j47dh0nzv0pkesvkodqfq6&ep=v1_gifs_search&rid=giphy.gif&ct=g)
+# Hey, I'm Sujal Gupta! 👋
+
+### SDET @ Gemini Solutions | Automation Engineer | AI & Infrastructure Enthusiast
+
+I enjoy engineering systems that are reliable, scalable, and intelligent. My interests lie at the intersection of software engineering, test automation, infrastructure, and AI-driven engineering workflows.
 
 ## 🚀 About Me
 
-I'm a passionate **Full-Stack Developer**, **Automation Engineer**, and **Tech Explorer** who loves building scalable web applications, automating testing pipelines, and experimenting with infrastructure and AI.
-
-- 🌱 Currently working on **Video Streaming**, **Real Estate Platforms**, **Real-Time Dashboards**, and a **Banking Platform**.  
-- 💼 Professionally working as a **QA Automation Engineer**, specializing in **Appium**, **Selenium**, **Cucumber**, **TestNG**, **JMeter**, and **LoadRunner**.  
-- 🧠 Learning and exploring **Infrastructure Automation** (Terraform, Ansible, Jenkins, AWS) and diving into **AI & ML** for intelligent system design.  
-- 💬 Ask me about **Frontend Development**, **Backend Development**, **DevOps**, **Cloud Technologies**, or **Automation Testing**.  
-- 📫 How to reach me: **[sujalgp2003@gmail.com](mailto:sujalgp2003@gmail.com)**  
-
----
-
-## 🛠️ Skills
-
-### 💻 Development
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Next.js](https://img.shields.io/badge/-Next.js-05122A?style=flat&logo=next.js)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql)&nbsp;
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql)&nbsp;
-![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb)&nbsp;
-
-### 🧪 QA & Automation
-![Appium](https://img.shields.io/badge/-Appium-05122A?style=flat&logo=appium)&nbsp;
-![Selenium](https://img.shields.io/badge/-Selenium-05122A?style=flat&logo=selenium)&nbsp;
-![Cucumber](https://img.shields.io/badge/-Cucumber-05122A?style=flat&logo=cucumber)&nbsp;
-![TestNG](https://img.shields.io/badge/-TestNG-05122A?style=flat&logo=testng)&nbsp;
-![JMeter](https://img.shields.io/badge/-JMeter-05122A?style=flat&logo=apache-jmeter)&nbsp;
-![LoadRunner](https://img.shields.io/badge/-LoadRunner-05122A?style=flat&logo=micro-focus)&nbsp;
-
-### ☁️ DevOps & Infra Automation
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker)&nbsp;
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-05122A?style=flat&logo=kubernetes)&nbsp;
-![Terraform](https://img.shields.io/badge/-Terraform-05122A?style=flat&logo=terraform)&nbsp;
-![Ansible](https://img.shields.io/badge/-Ansible-05122A?style=flat&logo=ansible)&nbsp;
-![Jenkins](https://img.shields.io/badge/-Jenkins-05122A?style=flat&logo=jenkins)&nbsp;
-![AWS](https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazon-aws)&nbsp;
-
-### 🤖 AI & Machine Learning (Exploring)
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![Pandas](https://img.shields.io/badge/-Pandas-05122A?style=flat&logo=pandas)&nbsp;
-![NumPy](https://img.shields.io/badge/-NumPy-05122A?style=flat&logo=numpy)&nbsp;
-![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-05122A?style=flat&logo=scikit-learn)&nbsp;
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow)&nbsp;
-![PyTorch](https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch)&nbsp;
+- 💼 Working as a **Software Development Engineer in Test (SDET) at Gemini Solutions**.
+- 🧪 Building automation frameworks using **Playwright, Selenium, Appium, Java, and TypeScript**.
+- 🤖 Exploring **AI Agents, MCP Servers, and intelligent automation** to improve software engineering workflows.
+- ☁️ Learning and experimenting with **AWS, Docker, Kubernetes, CI/CD, and Infrastructure Automation**.
+- ⚙️ Interested in **Distributed Systems, Performance Engineering, Chaos Engineering, and System Reliability**.
+- 🔭 Exploring ways to combine AI with test automation, developer productivity, and infrastructure engineering.
+- 📫 Reach me at: **sujalgp2003@gmail.com**
 
 ---
 
-## 🌟 Projects
+## 🛠️ Tech Stack
 
-### [📽️ Video Streaming Platform](https://github.com/sujal-98/videostreamer)
-A platform where users can stream and join live video sessions. Utilizes React, Node.js, and AWS.
+### 💻 Languages & Development
 
-### [🏠 Real Estate Website](https://github.com/sujal-98/realestate)
-A comprehensive real estate platform for listing and browsing properties. Built with React and Node.js.
+![Java](https://img.shields.io/badge/Java-05122A?style=flat&logo=openjdk)
+![TypeScript](https://img.shields.io/badge/TypeScript-05122A?style=flat&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-05122A?style=flat&logo=javascript)
+![Python](https://img.shields.io/badge/Python-05122A?style=flat&logo=python)
+![SQL](https://img.shields.io/badge/SQL-05122A?style=flat&logo=postgresql)
 
-### [🏦 Banking Platform](https://github.com/sujal-98/banking)
-A modern banking platform for managing accounts, transactions, and more. Developed using Next.js, Plaid, Dwolla, Appwrite, ShadCN, and Chart.js.
+### 🧪 Test Automation & Performance
 
-### [🐍 Multiplayer Snake Game](https://github.com/sujal-98/snake-online)
-An exciting multiplayer version of the classic Snake game. Developed with HTML, CSS, and JavaScript.
+![Playwright](https://img.shields.io/badge/Playwright-05122A?style=flat&logo=playwright)
+![Selenium](https://img.shields.io/badge/Selenium-05122A?style=flat&logo=selenium)
+![Appium](https://img.shields.io/badge/Appium-05122A?style=flat&logo=appium)
+![Cucumber](https://img.shields.io/badge/Cucumber-05122A?style=flat&logo=cucumber)
+![JMeter](https://img.shields.io/badge/JMeter-05122A?style=flat&logo=apachejmeter)
+![Allure](https://img.shields.io/badge/Allure-05122A?style=flat&logo=allure)
+
+### ☁️ DevOps & Infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-05122A?style=flat&logo=amazonaws)
+![Docker](https://img.shields.io/badge/Docker-05122A?style=flat&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-05122A?style=flat&logo=kubernetes)
+![Jenkins](https://img.shields.io/badge/Jenkins-05122A?style=flat&logo=jenkins)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-05122A?style=flat&logo=githubactions)
+![Terraform](https://img.shields.io/badge/Terraform-05122A?style=flat&logo=terraform)
+![Linux](https://img.shields.io/badge/Linux-05122A?style=flat&logo=linux)
+
+### 🤖 AI & Automation
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-05122A?style=flat&logo=githubcopilot)
+![LangChain](https://img.shields.io/badge/LangChain-05122A?style=flat&logo=langchain)
+![n8n](https://img.shields.io/badge/n8n-05122A?style=flat&logo=n8n)
+![FastAPI](https://img.shields.io/badge/FastAPI-05122A?style=flat&logo=fastapi)
 
 ---
 
-## 📈 GitHub Stats
+## 🔬 Areas of Interest
 
-![Profile views](https://komarev.com/ghpvc/?username=sujal-98&color=brightgreen)
+- **AI Engineering:** AI Agents, MCP, LLM-powered automation, RAG.
+- **Distributed Systems:** System Design, Networking, Fault Tolerance, Scalability.
+- **Reliability Engineering:** Chaos Engineering, Resilience Testing, Failure Analysis.
+- **Performance Engineering:** Load Testing, Bottleneck Analysis, System Optimization.
+- **Infrastructure:** Cloud Computing, Linux, Containerization, Infrastructure as Code.
 
-![Sujal's GitHub stats](https://github-readme-stats.vercel.app/api?username=sujal-98&show_icons=true&theme=radical)
+---
+
+## 📊 GitHub Statistics
+
+![Profile Views](https://komarev.com/ghpvc/?username=sujal-98&color=brightgreen)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sujal-98&show_icons=true&theme=radical)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sujal-98&layout=compact&theme=radical)
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=sujal-98&theme=radical)](https://git.io/streak-stats)
-
-[![Sujal's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sujal-98&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-![trophy](https://github-profile-trophy.vercel.app/?username=sujal-98&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com/?user=sujal-98&theme=radical)
 
 ---
 
-## 🔗 Connect with Me
+## 🤝 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-05122A?style=flat&logo=linkedin)](https://www.linkedin.com/in/sujal-gupta-117154247/)&nbsp;
-[![Twitter](https://img.shields.io/badge/-Twitter-05122A?style=flat&logo=twitter)](https://x.com/sujalgupta1412)&nbsp;
-[![Email](https://img.shields.io/badge/-Email-05122A?style=flat&logo=gmail)](mailto:sujalgp2003@gmail.com)&nbsp;
-
----
-
-## ⚡ Random Fact
-
-When I'm not coding, you can find me **stargazing** or **traveling**.  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-05122A?style=flat&logo=linkedin)](https://www.linkedin.com/in/sujal-gupta-117154247/)
+[![X](https://img.shields.io/badge/X-05122A?style=flat&logo=x)](https://x.com/sujalgupta1412)
+[![Email](https://img.shields.io/badge/Email-05122A?style=flat&logo=gmail)](mailto:sujalgp2003@gmail.com)
 
 ---
+
+*Building, breaking, learning, and engineering better systems. Always curious about what happens under the hood.*
 
 ⭐️ From [Sujal Gupta](https://github.com/sujal-98)
