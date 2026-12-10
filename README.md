@@ -69,9 +69,10 @@ I enjoy engineering systems that are reliable, scalable, and intelligent. My int
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sujal-98&color=brightgreen)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sujal-98&show_icons=true&theme=radical)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=sujal-98&show_icons=true&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sujal-98&layout=compact&theme=radical)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=sujal-98&layout=compact&theme=radical)
+
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=sujal-98&theme=radical)
 
